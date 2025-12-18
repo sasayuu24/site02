@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>まごころカフェ</title>
+    <meta name="author" content="">
+    <meta name="description" content="">
+    <link rel="icon" href="image/logo.png">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="site_header">
+        <div class="header_inner">
+            <h1 class="logo">
+                <a href="index.html">
+                    <img src="image/logo.png" alt="まごころカフェ">
+                </a>
+            </h1>
+            <p class="title_top">RESERVE</p>
+
+            <div class="hamburger">&#9776;</div>
+        </div>
+
+        <nav class="nav">
+            <ul>
+                <li><a href="index.html">TOP</a></li>
+                <li><a href="menu.html">MENU</a></li>
+                <li><a href="shop.html">SHOP</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="sns.html">SNS</a></li>
+                <li><a href="reserve.html">ご予約はこちらから</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>予約フォーム</h2>
+            <p>
+                ご予約は電話・メールでも承っております。
+            </p>
+
+            <form action="contact.php" method="post">
+                <table>
+                    <tr>
+                        <th>
+                            <label for="name">お名前</label>
+                        </th>
+                        <td>
+                            <input type="text" name="name" id="name" placeholder="山田 太郎" required>
+                            <br>
+                            <span class="caution">※入力必須</span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <th>
+                            <label for="mail">メールアドレス</label>
+                        </th>
+                        <td>
+                            <input type="text" name="mail" id="mail"><br>
+                            <input type="text" name="re_mail">
+                            <br>
+                            <span class="caution">※再入力</span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <th>店舗</th>
+                        <td>
+                            <label>
+                                <input type="radio" name="gender" value="main">本店
+                            </label>
+                            <label>
+                                <input type="radio" name="gender" value="shibuya">渋谷店
+                            </label>
+                            <br>
+                            <label>
+                                <input type="radio" name="gender" value="kitijyouji">吉祥寺店
+                            </label>
+                            <label>
+                                <input type="radio" name="gender" value="harajyuku">原宿店
+                            </label>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <th>日付</th>
+                        <td>
+                            <select name="local">
+                                <option>選択してください</option>
+                                <option value="11/1">11/1</option>
+                                <option value="11/2">11/2</option>
+                                <option value="11/3">11/3</option>
+                                <option value="11/4">11/4</option>
+                            </select>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <th>時間</th>
+                        <td>
+                            <select name="local">
+                                <option>選択してください</option>
+                                <option value="13:00">13:00</option>
+                                <option value="14:00">14:00</option>
+                                <option value="15:00">15:00</option>
+                                <option value="16:00">16:00</option>
+                            </select>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <th>メルマガを受け取る</th>
+                        <td>
+                            <label>
+                                <input type="checkbox" name="magazine" value="yes" checked>希望する
+                            </label>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <th>
+                            <label for="comment">ご意見・お問い合せ</label>
+                        </th>
+                        <td>
+                            <textarea name="comment" rows="6" id="comment"
+                                placeholder="その他ご要望をこちらにご記入お願いします。"></textarea>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td colspan="2">
+                            <input type="submit" value="送信ボタン">
+                        </td>
+                    </tr>
+                </table>
+            </form>
+        </section>
+
+    </main>
+    <footer>
+        <h3>営業時間</h3>
+        <div class="time">
+            <p>平日 13:00~17:00</p>
+            <p>土・日・祝日 13:00~19:00</p>
+        </div>
+        <h3>まごころカフェ</h3>
+        <div class="page">
+            <a href="menu.html">MENU</a>
+            <a href="shop.html">SHOP</a>
+            <a href="about.html">ABOUT</a>
+        </div>
+        <div class="button">
+            <a href="#" class="phone_btn">電話はこちら →</a>
+            <a href="#" class="mail_btn">メールはこちら →</a>
+        </div>
+        <div class="sns">
+            <img src="image/line.png" width="48" height="48" alt="LINEのアカウント">
+            <img src="image/instagram.png" width="48" height="48" alt="instagramのアカウント">
+            <img src="image/facebook.png" width="48" height="48" alt="facebookのアカウント">
+        </div>
+        <br>
+        <small>@magokoro inc.</small>
+    </footer>
+    <script src="javascript/javascript.js"></script>
+</body>
+
+</html>
